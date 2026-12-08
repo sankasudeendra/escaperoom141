@@ -2,12 +2,6 @@ TODO:
 
 RITHVIK: 
 
-- Assign To Dos for both
-- Write the if and if else commands for the up, down, left, and right actions
-- Update the scores
-- Add the "pickup" command so players start earning points when they land on certain tiles
-- Dock points when players land on a trap block
-
 | Task | Date Completed | Time Expected | Time Taken |
 | --- | --- | --- | --- |
 | Assign To Dos for both | Row 1, Col 2 | Row 1, Col 3 | Row 1, Col 4 |
