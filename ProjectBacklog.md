@@ -24,3 +24,4 @@ Rithvik:
 
 Sankarshana:
 - Created github repo & uploaded starter files
+<img width="3024" height="1654" alt="image" src="https://github.com/user-attachments/assets/3e825162-1c5b-423a-aa76-56ca454d51d4" />
