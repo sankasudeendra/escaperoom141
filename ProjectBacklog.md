@@ -12,6 +12,7 @@ SANKARSHANA:
 
 - Create and set up GitHub repository
 - Implement the replay command to print total scores and things
+- Implement the help command to display possible commands
 - Implement the quit command to exit the game effectively
 - Help write code for the up, down, left, and right actions
 - Write the code for the jump up and jump down actions
