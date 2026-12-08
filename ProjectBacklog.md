@@ -8,15 +8,16 @@ RITHVIK:
 - Add the "pickup" command so players start earning points when they land on certain tiles
 - Dock points when players land on a trap block
 
+| Task | Date Completed | Time Expected | Time Taken |
+| --- | --- | --- | --- |
+| Assign To Dos for both | Row 1, Col 2 | Row 1, Col 3 | Row 1, Col 4 |
+| Write up/down/left/right movement actions | Row 2, Col 2 | Row 2, Col 3 | Row 2, Col 4 |
+| Update the scores | Row 3, Col 2 | Row 3, Col 3 | Row 3, Col 4 |
+| Implement pickup command | Row 4, Col 2 | Row 4, Col 3 | Row 4, Col 4 |
+| Dock points on trap blocks | Row 5, Col 2 | Row 5, Col 3 | Row 5, Col 4 |
+
+
 SANKARSHANA:
-
-- Create and set up GitHub repository ✔️ 12/8
-- Implement the replay command to print total scores and things
-- Implement the help command to display possible commands
-- Implement the quit command to exit the game effectively
-- Help write code for the up, down, left, and right actions
-- Write the code for the jump up and jump down actions
-
 
 | Task | Date Completed | Time Expected | Time Taken |
 | --- | --- | --- | --- |
