@@ -16,10 +16,10 @@ SANKARSHANA:
 | Task | Date Completed | Time Expected | Time Taken |
 | --- | --- | --- | --- |
 | Create & set up GitHub repository | 12/8 | 5 min | 5 min |
-| Implement help command | Row 2, Col 2 | Row 2, Col 3 | Row 2, Col 4 |
-| Implement replay command | Row 3, Col 2 | Row 3, Col 3 | Row 3, Col 4 |
-| Implement quit command | Row 4, Col 2 | Row 4, Col 3 | Row 4, Col 4 |
-| Write jump up/down actions | Row 5, Col 2 | Row 5, Col 3 | Row 5, Col 4 |
+| Write jump up/down actions | 12/9 | 20 min | 10 min |
+| Implement help command | Row 3, Col 2 | Row 3, Col 3 | Row 3, Col 4 |
+| Implement replay command | Row 4, Col 2 | Row 4, Col 3 | Row 4, Col 4 |
+| Implement quit command | Row 5, Col 2 | Row 5, Col 3 | Row 5, Col 4 |
 
 
 **12/8**
@@ -35,6 +35,7 @@ Sankarshana:
 
 
 **12/9**
+
 Rithvik:
 
 - Wrote up/down/left/right movement actions
