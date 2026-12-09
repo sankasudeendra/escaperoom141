@@ -89,6 +89,12 @@ public class EscapeRoom
 			game.movePlayer(0, m);
 		}
 
+		else if (line.equals("pickup") || line.equals("p"))
+		{
+			score = score + game.pickupPrize();
+		}
+
+		
       /* TODO: get all the commands working */
 	  /* Your code here */
     
