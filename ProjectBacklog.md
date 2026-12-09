@@ -38,7 +38,8 @@ Sankarshana:
 Rithvik:
 
 - Wrote up/down/left/right movement actions
-- 
+- <img width="478" height="531" alt="Screenshot 2026-12-09 at 11 45 06 AM" src="https://github.com/user-attachments/assets/e753f355-9f99-48a5-88de-6199e7441d56" />
+
 
 Sankarshana:
 - Created jump commands for all 4 directions
