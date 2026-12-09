@@ -46,4 +46,5 @@ Rithvik:
 
 Sankarshana:
 - Created jump commands for all 4 directions
-<img width="1042" height="586" alt="image" src="https://github.com/user-attachments/assets/95ac40eb-c01b-4697-84e6-0fa24005d5d8" />
+<img width="1042" height="586" alt="image" src="https://github.com/user-attachments/assets/43a9b013-91ea-4dc2-92ae-4cd359054dee" />
+
