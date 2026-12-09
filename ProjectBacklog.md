@@ -5,8 +5,8 @@ RITHVIK:
 | Task | Date Completed | Time Expected | Time Taken |
 | --- | --- | --- | --- |
 | Assign To Dos for both | 12/8 | 15 | 10 |
-| Write up/down/left/right movement actions | Row 2, Col 2 | Row 2, Col 3 | Row 2, Col 4 |
-| Update the scores | Row 3, Col 2 | Row 3, Col 3 | Row 3, Col 4 |
+| Write up/down/left/right movement actions | 12/9 | 20 | 20 |
+| Update the scores | 12/9 | 5 | 5 |
 | Implement pickup command | Row 4, Col 2 | Row 4, Col 3 | Row 4, Col 4 |
 | Dock points on trap blocks | Row 5, Col 2 | Row 5, Col 3 | Row 5, Col 4 |
 
