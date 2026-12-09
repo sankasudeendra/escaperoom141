@@ -26,6 +26,8 @@ SANKARSHANA:
 
 Rithvik: 
 - Assigned all todos
+- <img width="811" height="607" alt="Screenshot 2026-12-09 at 11 08 55 AM" src="https://github.com/user-attachments/assets/804b82a8-530c-4b52-ae1b-fac270e22c18" />
+
 
 Sankarshana:
 - Created github repo & uploaded starter files
