@@ -40,6 +40,9 @@ Rithvik:
 - Wrote up/down/left/right movement actions
 - <img width="478" height="531" alt="Screenshot 2026-12-09 at 11 45 06 AM" src="https://github.com/user-attachments/assets/e753f355-9f99-48a5-88de-6199e7441d56" />
 
+- Wrote command for updating player score
+- <img width="978" height="202" alt="image" src="https://github.com/user-attachments/assets/37c07f57-a7df-4a8b-a888-fc446bb41bc2" />
+
 
 Sankarshana:
 - Created jump commands for all 4 directions
