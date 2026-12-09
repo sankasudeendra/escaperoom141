@@ -94,14 +94,14 @@ public class EscapeRoom
 			score = score + game.pickupPrize();
 		}
 
+		if (game.isTrap())
+		{
+			score = score + game.springTrap();
+		}
+
 		
-      /* TODO: get all the commands working */
-	  /* Your code here */
-    
-      
     }
 
-  
 
     score += game.endGame();
 
