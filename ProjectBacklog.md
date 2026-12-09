@@ -37,6 +37,8 @@ Sankarshana:
 **12/9**
 Rithvik:
 
+- Wrote up/down/left/right movement actions
+- 
 
 Sankarshana:
 - Created jump commands for all 4 directions
