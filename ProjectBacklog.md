@@ -4,7 +4,7 @@ RITHVIK:
 
 | Task | Date Completed | Time Expected | Time Taken |
 | --- | --- | --- | --- |
-| Assign To Dos for both | Row 1, Col 2 | Row 1, Col 3 | Row 1, Col 4 |
+| Assign To Dos for both | 12/8 | 15 | 10 |
 | Write up/down/left/right movement actions | Row 2, Col 2 | Row 2, Col 3 | Row 2, Col 4 |
 | Update the scores | Row 3, Col 2 | Row 3, Col 3 | Row 3, Col 4 |
 | Implement pickup command | Row 4, Col 2 | Row 4, Col 3 | Row 4, Col 4 |
