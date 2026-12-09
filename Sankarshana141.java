@@ -121,31 +121,6 @@ public class EscapeRoom
 		}
 
 
-//If user needs help
-    else if (line.equals("help") || line.equals("?"))
-    {
-      System.out.println("Valid commands: ");
-    // didnt learn for loops >:(
-      System.out.print("right, left, up, down, r, l, u, d, jump, jr, jumpleft, jl, jumpup, ju, jumpdown, jd, pickup, p, quit, q, replay, help, ?");
-    }
-
-
-//If user wants to replay
-    else if (line.equals("replay"))
-    {
-      System.out.println("Steps: " + game.getSteps());
-      System.out.println("Score: " + score);
-      game.replay();
-    }
-
-
-//If user wants to quit
-    else if (line.equals("quit") || line.equals("q"))
-    {
-      play = false;
-    }
-
-
 //Check if the space is a trap
 		if (game.isTrap(px, py))
 		{
@@ -170,3 +145,4 @@ public class EscapeRoom
     System.out.println("steps=" + game.getSteps());
   }
 }
+
