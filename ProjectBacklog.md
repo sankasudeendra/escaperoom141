@@ -32,3 +32,12 @@ Rithvik:
 Sankarshana:
 - Created github repo & uploaded starter files
 <img width="3024" height="1654" alt="image" src="https://github.com/user-attachments/assets/3e825162-1c5b-423a-aa76-56ca454d51d4" />
+
+
+**12/9**
+Rithvik:
+
+
+Sankarshana:
+- Created jump commands for all 4 directions
+<img width="1042" height="586" alt="image" src="https://github.com/user-attachments/assets/95ac40eb-c01b-4697-84e6-0fa24005d5d8" />
