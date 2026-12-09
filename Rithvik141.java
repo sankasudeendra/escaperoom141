@@ -73,6 +73,22 @@ public class EscapeRoom
 		{	
 			game.movePlayer(m, 0);
 		}
+
+		else if (line.equals("left") || line.equals("l"))
+		{	
+			game.movePlayer(-m, 0);
+		}
+		
+		else if (line.equals("up") || line.equals("u"))
+		{	
+			game.movePlayer(0, -m);
+		}
+		
+		else if (line.equals("down") || line.equals("d"))
+		{	
+			game.movePlayer(0, m);
+		}
+
       /* TODO: get all the commands working */
 	  /* Your code here */
     
