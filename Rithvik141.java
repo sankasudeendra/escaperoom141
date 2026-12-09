@@ -94,9 +94,9 @@ public class EscapeRoom
 			score = score + game.pickupPrize();
 		}
 
-		if (game.isTrap())
+		if (game.isTrap(px, py))
 		{
-			score = score + game.springTrap();
+			score = score + game.springTrap(px, py);
 		}
 
 		
