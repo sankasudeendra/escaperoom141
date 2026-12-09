@@ -65,6 +65,14 @@ public class EscapeRoom
     boolean play = true;
     while (play)
     {
+
+		System.out.print("Enter command: "); 
+		String line = in.nextLine().trim().toLowerCase();
+
+		if (line.equals("right") || line.equals("r"))
+		{	
+			game.movePlayer(m, 0);
+		}
       /* TODO: get all the commands working */
 	  /* Your code here */
     
