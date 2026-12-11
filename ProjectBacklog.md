@@ -64,7 +64,6 @@ Rithvik:
 - Discussed what kind of video to submit in order to best showcase project
 
 
-
 Sankarshana:
 
 - Implemented help, replay, quit, and invalid command parts
