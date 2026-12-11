@@ -126,7 +126,7 @@ public class EscapeRoom
     {
       System.out.println("Valid commands: ");
     // didnt learn for loops >:(
-      System.out.print("right, left, up, down, r, l, u, d, jump, jr, jumpleft, jl, jumpup, ju, jumpdown, jd, pickup, p, quit, q, replay, help, ?");
+      System.out.println("right, left, up, down, r, l, u, d, jump, jr, jumpleft, jl, jumpup, ju, jumpdown, jd, pickup, p, quit, q, replay, help, ?");
     }
 
 
