@@ -23,7 +23,7 @@ SANKARSHANA:
 | Implement replay command | 12/11 | 10 | 15 |
 | Implement quit command | 12/11 | 15 | 10 |
 | Implement invalid command message | 12/11 | 15 | 5 |
-| Record Video | 12/11 | 5 | 5 |
+| Record Video | - | - | - |
 
 
 **12/8**
@@ -61,6 +61,7 @@ Sankarshana:
 Rithvik:
 - Implemented pickup command and made trap points command
 <img width="1140" height="564" alt="image" src="https://github.com/user-attachments/assets/473f709a-d0cc-4f22-9ab4-8c523cf18f7a" />
+- Discussed what kind of video to submit in order to best showcase project
 
 
 
@@ -68,3 +69,4 @@ Sankarshana:
 
 - Implemented help, replay, quit, and invalid command parts
 <img width="1876" height="934" alt="image" src="https://github.com/user-attachments/assets/3d2c5427-7943-44fb-81d5-93f5c4527114" />
+- Discussed what kind of video to submit in order to best showcase project
