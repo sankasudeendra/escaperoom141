@@ -58,7 +58,7 @@ Sankarshana:
 **12/11**
 
 Rithvik:
--Implemented pickup command and made trap points command
+- Implemented pickup command and made trap points command
 <img width="1140" height="564" alt="image" src="https://github.com/user-attachments/assets/473f709a-d0cc-4f22-9ab4-8c523cf18f7a" />
 
 
