@@ -65,3 +65,6 @@ Rithvik:
 
 
 Sankarshana:
+
+- Implemented help, replay, quit, and invalid command parts
+<img width="1876" height="934" alt="image" src="https://github.com/user-attachments/assets/3d2c5427-7943-44fb-81d5-93f5c4527114" />
