@@ -22,6 +22,7 @@ SANKARSHANA:
 | Implement help command | 12/9 | 15 | 10 |
 | Implement replay command | 12/11 | 10 | 15 |
 | Implement quit command | 12/11 | 15 | 10 |
+| Implement invalid command message | 12/11 | 15 | 5 |
 | Record Video | 12/11 | 5 | 5 |
 
 
