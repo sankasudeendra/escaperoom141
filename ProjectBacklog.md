@@ -7,19 +7,22 @@ RITHVIK:
 | Assign To Dos for both | 12/8 | 15 | 10 |
 | Write up/down/left/right movement actions | 12/9 | 20 | 20 |
 | Update the scores | 12/9 | 5 | 5 |
-| Implement pickup command | Row 4, Col 2 | Row 4, Col 3 | Row 4, Col 4 |
-| Dock points on trap blocks | Row 5, Col 2 | Row 5, Col 3 | Row 5, Col 4 |
+| Implement pickup command | 12/11 | 10 | 10 |
+| Dock points on trap blocks | 12/11 | 5 | 5 |
+| Finish Documentation | 12/11 | 20 | 20 |
+
 
 
 SANKARSHANA:
 
 | Task | Date Completed | Time Expected | Time Taken |
 | --- | --- | --- | --- |
-| Create & set up GitHub repository | 12/8 | 5 min | 5 min |
-| Write jump up/down actions | 12/9 | 20 min | 10 min |
-| Implement help command | Row 3, Col 2 | Row 3, Col 3 | Row 3, Col 4 |
-| Implement replay command | Row 4, Col 2 | Row 4, Col 3 | Row 4, Col 4 |
-| Implement quit command | Row 5, Col 2 | Row 5, Col 3 | Row 5, Col 4 |
+| Create & set up GitHub repository | 12/8 | 5 | 5 |
+| Write jump up/down actions | 12/9 | 20 | 10 |
+| Implement help command | 12/9 | 15 | 10 |
+| Implement replay command | 12/11 | 10 | 15 |
+| Implement quit command | 12/11 | 15 | 10 |
+| Record Video | 12/11 | 5 | 5 |
 
 
 **12/8**
