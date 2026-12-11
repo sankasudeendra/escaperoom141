@@ -61,17 +61,107 @@ public class EscapeRoom
     "jump", "jr", "jumpleft", "jl", "jumpup", "ju", "jumpdown", "jd",
     "pickup", "p", "quit", "q", "replay", "help", "?"};
   
-    // set up game
+    
+// Keep game looping until user quits
     boolean play = true;
     while (play)
     {
-      /* TODO: get all the commands working */
-	  /* Your code here */
-    
-      
+
+
+//Ask user what they want to do
+		System.out.print("Enter command: "); 
+		String line = in.nextLine().trim().toLowerCase();
+
+
+//If user wants to move right, left, up, or down
+		if (line.equals("right") || line.equals("r"))
+		{	
+			game.movePlayer(m, 0);
+		}
+
+		else if (line.equals("left") || line.equals("l"))
+		{	
+			game.movePlayer(-m, 0);
+		}
+		
+		else if (line.equals("up") || line.equals("u"))
+		{	
+			game.movePlayer(0, -m);
+		}
+		
+		else if (line.equals("down") || line.equals("d"))
+		{	
+			game.movePlayer(0, m);
+		}
+
+
+//If user wants to jump right, left, up, or down
+    else if (line.equals("jump") || line.equals("jr"))
+		{	
+			game.movePlayer(2 * m, 0);
+		}
+    else if (line.equals("jumpleft") || line.equals("jl"))
+		{	
+			game.movePlayer(-2 * m, 0);
+		}
+    else if (line.equals("jumpup") || line.equals("ju"))
+		{	
+			game.movePlayer(0, -2 * m);
+		}
+    else if (line.equals("jumpdown") || line.equals("jd"))
+		{	
+			game.movePlayer(0, 2 * m);
+		}
+
+
+//If user wants to pick up prize
+		else if (line.equals("pickup") || line.equals("p"))
+		{
+			score = score + game.pickupPrize();
+		}
+
+
+//If user needs help
+    else if (line.equals("help") || line.equals("?"))
+    {
+      System.out.println("Valid commands: ");
+    // didnt learn for loops >:(
+      System.out.print("right, left, up, down, r, l, u, d, jump, jr, jumpleft, jl, jumpup, ju, jumpdown, jd, pickup, p, quit, q, replay, help, ?");
     }
 
-  
+
+//If user wants to replay
+    else if (line.equals("replay"))
+    {
+      System.out.println("Steps: " + game.getSteps());
+      System.out.println("Score: " + score);
+      game.replay();
+    }
+
+
+//If user wants to quit
+    else if (line.equals("quit") || line.equals("q"))
+    {
+      play = false;
+    }
+
+//Invalid command?
+    else
+    {
+      System.out.println("Invalid command has been entered, you have been penalized.");
+      System.out.println("For a list of valid commands, type 'help' or '?'.");
+      score -= 5;
+    }
+
+
+//Check if the space is a trap
+		if (game.isTrap(px, py))
+		{
+			score = score + game.springTrap(px, py);
+		}
+		
+    }
+
 
     score += game.endGame();
 
@@ -79,5 +169,3 @@ public class EscapeRoom
     System.out.println("steps=" + game.getSteps());
   }
 }
-
-        
